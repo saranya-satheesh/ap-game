@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pay the Vendor – Accounts Payable Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Progress bar ── -->
+  <header id="header">
+    <div id="game-title">Pay the Vendor</div>
+    <div id="progress-wrapper">
+      <div id="progress-bar">
+        <div id="progress-fill"></div>
+      </div>
+      <div id="stage-label">Stage 1 of 4</div>
+    </div>
+  </header>
+
+  <!-- ── Main game screen ── -->
+  <main id="game-screen" class="hidden">
+    <!-- Left column: character + scenario -->
+    <section id="col-character">
+      <div id="character-avatar"></div>
+      <h2 id="character-name"></h2>
+      <p id="scenario-text"></p>
+    </section>
+
+    <!-- Centre column: drop zone + hand-off button -->
+    <section id="col-dropzone">
+      <div id="dropzone-label"></div>
+      <div id="dropzone"></div>
+      <button id="handoff-btn">Hand Off</button>
+    </section>
+
+    <!-- Right column: draggable document cards -->
+    <section id="col-cards">
+      <h3 class="panel-heading">Available Documents</h3>
+      <div id="cards-panel"></div>
+    </section>
+  </main>
+
+  <!-- ── Stage feedback screen ── -->
+  <div id="feedback-screen" class="hidden">
+    <div id="feedback-card">
+      <div id="feedback-icon"></div>
+      <h2 id="feedback-title"></h2>
+      <p id="feedback-body"></p>
+      <div id="feedback-items"></div>
+      <button id="next-stage-btn">Continue →</button>
+    </div>
+  </div>
+
+  <!-- ── Final summary screen ── -->
+  <div id="summary-screen" class="hidden">
+    <div id="summary-card">
+      <h1 id="summary-headline"></h1>
+      <p id="summary-narrative"></p>
+      <div id="summary-stages"></div>
+      <div id="total-stars"></div>
+      <button id="play-again-btn">Play Again</button>
+    </div>
+  </div>
+
+  <!-- ── Toast notification ── -->
+  <div id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
